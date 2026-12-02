@@ -5,6 +5,7 @@ type: dataset
 authors:
   - family-names: "Romadhan"
     given-names: "Fajar"
+    orcid: "https://orcid.org/0009-0005-4557-554X"
     email: "fajaromadhan@gmail.com"
     affiliation: "Universitas Bina Darma"
   - family-names: "Muzakir"
@@ -31,6 +32,7 @@ preferred-citation:
   authors:
     - family-names: "Romadhan"
       given-names: "Fajar"
+      orcid: "https://orcid.org/0009-0005-4557-554X"
     - family-names: "Muzakir"
       given-names: "Ari"
     - family-names: "Ependi"

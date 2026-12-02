@@ -148,6 +148,7 @@ The **ABSA-FMI** system manual and technical documentation are officially regist
 ## Authors & Academic Profiles
 
 - **Fajar Romadhan** — Department of Information Systems, Universitas Bina Darma, Palembang, Indonesia  
+  [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--4557--554X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-4557-554X)
   [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-CMcrCYYAAAAJ-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=CMcrCYYAAAAJ)
   [![ResearchGate](https://img.shields.io/badge/ResearchGate-Fajar--Romadhan-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Fajar-Romadhan)
   [![Kaggle](https://img.shields.io/badge/Kaggle-jareedhnnn-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/jareedhnnn)
