@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this dataset, code, or methodology, please cite the accompanying IEEE ICVEE 2026 paper."
+title: "Indonesia-Fashion-ABSA: Attention-Enhanced Multi-Output LSTM for Multi-Aspect Sentiment Understanding in Indonesian Fashion Marketplace"
+type: dataset
+authors:
+  - family-names: "Romadhan"
+    given-names: "Fajar"
+    email: "fajaromadhan@gmail.com"
+    affiliation: "Universitas Bina Darma"
+  - family-names: "Muzakir"
+    given-names: "Ari"
+    affiliation: "Universitas Bina Darma"
+  - family-names: "Ependi"
+    given-names: "Usman"
+    affiliation: "Universitas Bina Darma"
+  - given-names: "Andri"
+    affiliation: "Universitas Bina Darma"
+repository-code: "https://github.com/fajar-romadhan/Indonesia-Fashion-ABSA"
+url: "https://ieeexplore.ieee.org/document/11766515"
+license: MIT
+keywords:
+  - aspect-based-sentiment-analysis
+  - indonesian-nlp
+  - lstm
+  - attention-mechanism
+  - word2vec
+  - e-commerce-reviews
+preferred-citation:
+  type: conference-paper
+  title: "Attention-Enhanced Multi-Output LSTM for Multi-Aspect Sentiment Understanding in Indonesian Fashion Marketplace"
+  authors:
+    - family-names: "Romadhan"
+      given-names: "Fajar"
+    - family-names: "Muzakir"
+      given-names: "Ari"
+    - family-names: "Ependi"
+      given-names: "Usman"
+    - given-names: "Andri"
+  collection-title: "2026 Ninth International Conference on Vocational Education and Electrical Engineering (ICVEE)"
+  year: 2026
+  start: 348
+  end: 353
+  publisher:
+    name: "IEEE"
+  conference:
+    name: "The 9th IEEE International Conference on Vocational Education and Electrical Engineering (ICVEE 2026)"
+    city: "Surabaya"
+    country: "ID"
+  doi: "10.1109/ICVEE71133.2026.11766515"
+  url: "https://ieeexplore.ieee.org/document/11766515"
