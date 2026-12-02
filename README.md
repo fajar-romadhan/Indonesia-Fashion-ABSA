@@ -2,6 +2,7 @@
 
 [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-10.1109%2FICVEE71133.2026.11766515-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11766515)
 [![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/jareedhnnn/shopee-fashion-reviews-indonesian)
+[![Hugging Face Model](https://img.shields.io/badge/Hugging%20Face-Model%20Weights-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/fajarromadhan/absa-fmi-lstm-attention)
 [![Hugging Face Space](https://img.shields.io/badge/Hugging%20Face-Backend%20API-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/fajarromadhan/absa-lstm-backend)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel&logoColor=white)](https://absa-lstm-project.vercel.app/)
 [![HKI DJKI](https://img.shields.io/badge/HKI%20DJKI-001433941-2E7D32)](docs/ABSA-FMI_System_Manual_Book.pdf)
@@ -114,6 +115,7 @@ For full column schemas, aspect-level label distributions, and the filename mapp
 ## Live Demo, API & Documentation
 
 - **Web Application (Vercel)**: [https://absa-lstm-project.vercel.app/](https://absa-lstm-project.vercel.app/)
+- **Pre-trained Model Weights (Hugging Face Model)**: [https://huggingface.co/fajarromadhan/absa-fmi-lstm-attention](https://huggingface.co/fajarromadhan/absa-fmi-lstm-attention)
 - **Backend Inference Space (Hugging Face)**: [https://huggingface.co/spaces/fajarromadhan/absa-lstm-backend](https://huggingface.co/spaces/fajarromadhan/absa-lstm-backend)
 - **Interactive API Docs (Swagger)**: [https://fajarromadhan-absa-lstm-backend.hf.space/docs](https://fajarromadhan-absa-lstm-backend.hf.space/docs)
 - **Kaggle Dataset Mirror**: [https://www.kaggle.com/datasets/jareedhnnn/shopee-fashion-reviews-indonesian](https://www.kaggle.com/datasets/jareedhnnn/shopee-fashion-reviews-indonesian)
